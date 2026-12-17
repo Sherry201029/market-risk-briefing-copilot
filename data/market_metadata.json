@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T11:15:40+00:00",
+  "updated_at_utc": "2026-12-17T04:58:01+00:00",
   "source": "live_yfinance",
   "tickers": [
     "SPY",
@@ -13,8 +13,8 @@
     "USO",
     "^VIX"
   ],
-  "rows": 500,
+  "rows": 505,
   "start_date": "2024-12-16",
-  "end_date": "2026-12-14",
+  "end_date": "2026-12-16",
   "purpose": "Daily cached market data for the AI Market Pulse & Risk Briefing Dashboard."
 }
